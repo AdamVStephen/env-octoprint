@@ -1,0 +1,68 @@
+api:
+  key: B81G4mUOOr-uJ2WWhFXsTOKwmHgUyxvJtUAOIwVoShw
+plugins:
+  announcements:
+    _config_version: 1
+    channels:
+      _blog:
+        read_until: 1734507000
+      _important:
+        read_until: 1698310200
+      _octopi:
+        read_until: 1684929600
+      _plugins:
+        read_until: 1732406400
+      _releases:
+        read_until: 1730798460
+  classicwebcam:
+    _config_version: 1
+    snapshot: http://127.0.0.1:8080/?action=snapshot
+    stream: /webcam/?action=stream
+  cura:
+    cura_engine: null
+  discovery:
+    publicPort: 80
+    upnpUuid: e183c572-5b4b-4a3d-a66b-1ab4bcf2da7a
+  errortracking:
+    unique_id: 265d3f9d-9992-416b-9c40-377a770a2ddf
+  gcodeviewer:
+    _config_version: 1
+  softwareupdate:
+    _config_version: 9
+  tracking:
+    enabled: true
+    unique_id: 25b3eaed-9ed5-4c42-a20b-5a469c678f63
+  virtual_printer:
+    _config_version: 1
+printerProfiles:
+  default: _default
+server:
+  commands:
+    serverRestartCommand: sudo service octoprint restart
+    systemRestartCommand: sudo shutdown -r now
+    systemShutdownCommand: sudo shutdown -h now
+  firstRun: true
+  onlineCheck:
+    enabled: true
+    host: 8.8.8.8
+  pluginBlacklist:
+    enabled: true
+  secretKey: 2e1e1422d288546b163aa64dff32e756cdf24ca0cd962538975b4fce706a3b52
+  seenWizards:
+    backup: null
+    classicwebcam: 1
+    corewizard: 4
+    file_check: 1
+    tracking: null
+temperature:
+  profiles:
+  - bed: 100
+    chamber: null
+    extruder: 210
+    name: ABS
+  - bed: 70
+    chamber: null
+    extruder: 215
+    name: PLA
+webcam:
+  ffmpeg: /usr/bin/ffmpeg

@@ -1,0 +1,91 @@
+__version: 1.11.5
+ender3v2tempfix:
+  available: false
+  compatible: true
+  disabled: false
+  error: null
+  hash: 997cb4b409a70cd5e41f99584258c21c
+  information:
+    local:
+      name: 0.0.4
+      value: 0.0.4
+    needs_online: true
+    remote:
+      name: 0.0.4
+      release_notes: https://github.com/SimplyPrint/OctoPrint-Creality2xTemperatureReportingFix/releases/tag/0.0.4
+      value: 0.0.4
+  online: true
+  possible: true
+  timestamp: 1766857434.0286431
+file_check:
+  available: false
+  compatible: true
+  disabled: false
+  error: null
+  hash: 1fd09fc3c2f8c1aeed388eb17f6ae350
+  information:
+    local:
+      name: 2025.7.23
+      value: 2025.7.23
+    needs_online: true
+    remote:
+      name: 2025.7.23
+      release_notes: https://github.com/OctoPrint/OctoPrint-FileCheck/releases/tag/2025.7.23
+      value: 2025.7.23
+  online: true
+  possible: true
+  timestamp: 1766857434.0545793
+firmware_check:
+  available: false
+  compatible: true
+  disabled: false
+  error: null
+  hash: 8c1d94bd71f0c8577eb5fadcc6f3a899
+  information:
+    local:
+      name: 2025.7.23
+      value: 2025.7.23
+    needs_online: true
+    remote:
+      name: 2025.7.23
+      release_notes: https://github.com/OctoPrint/OctoPrint-FirmwareCheck/releases/tag/2025.7.23
+      value: 2025.7.23
+  online: true
+  possible: true
+  timestamp: 1766857434.0372446
+octoprint:
+  available: false
+  compatible: true
+  disabled: false
+  error: null
+  hash: 0fa5a648e76552cbf218fdbdff6bb884
+  information:
+    local:
+      name: 1.11.5
+      value: 1.11.5
+    needs_online: true
+    remote:
+      name: 1.11.5
+      release_notes: https://github.com/OctoPrint/OctoPrint/releases/tag/1.11.5
+      value: 1.11.5
+  online: true
+  possible: true
+  timestamp: 1766857434.0606544
+pi_support:
+  available: false
+  compatible: true
+  disabled: false
+  error: null
+  hash: ea3f2426d78ac9e1efe43928166e7a9f
+  information:
+    local:
+      name: 2025.7.23
+      value: 2025.7.23
+    needs_online: true
+    remote:
+      name: 2025.7.23
+      release_notes: https://github.com/OctoPrint/OctoPrint-PiSupport/releases/tag/2025.7.23
+      value: 2025.7.23
+  online: true
+  possible: true
+  timestamp: 1766857434.0472484

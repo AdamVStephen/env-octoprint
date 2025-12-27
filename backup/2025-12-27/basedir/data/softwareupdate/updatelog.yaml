@@ -1,0 +1,32 @@
+- current_version: 1.10.3
+  datetime: '2025-12-27 17:42:13'
+  display_name: OctoPrint
+  release_notes: https://github.com/OctoPrint/OctoPrint/releases/tag/1.11.5
+  success: true
+  target: octoprint
+  target_version: 1.11.5
+  text: Update successful
+- current_version: 2024.11.12
+  datetime: '2025-12-27 17:42:41'
+  display_name: File Check Plugin
+  release_notes: https://github.com/OctoPrint/OctoPrint-FileCheck/releases/tag/2025.7.23
+  success: true
+  target: file_check
+  target_version: 2025.7.23
+  text: Update successful
+- current_version: 2021.10.11
+  datetime: '2025-12-27 17:43:08'
+  display_name: Firmware Check Plugin
+  release_notes: https://github.com/OctoPrint/OctoPrint-FirmwareCheck/releases/tag/2025.7.23
+  success: true
+  target: firmware_check
+  target_version: 2025.7.23
+  text: Update successful
+- current_version: 2023.10.10
+  datetime: '2025-12-27 17:43:36'
+  display_name: Pi Support Plugin
+  release_notes: https://github.com/OctoPrint/OctoPrint-PiSupport/releases/tag/2025.7.23
+  success: true
+  target: pi_support
+  target_version: 2025.7.23
+  text: Update successful

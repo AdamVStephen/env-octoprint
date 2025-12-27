@@ -1,0 +1,6 @@
+/:
+- _count: 4
+  _timestamp: 1766857727.7114737
+  base_url: http://srv-octopi-1.local/
+  path: /
+  query_string: l10n=en

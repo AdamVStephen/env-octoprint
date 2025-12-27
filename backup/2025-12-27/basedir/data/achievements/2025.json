@@ -1,0 +1,26 @@
+{
+  "last_version": "1.11.5",
+  "seen_versions": 2,
+  "server_starts": 18,
+  "prints_started": 15,
+  "prints_cancelled": 0,
+  "prints_errored": 0,
+  "prints_finished": 5,
+  "prints_started_per_weekday": {
+    "6": 3,
+    "0": 7,
+    "5": 5
+  },
+  "print_duration_total": 60450.640819731,
+  "print_duration_cancelled": 0.0,
+  "print_duration_errored": 0.0,
+  "print_duration_finished": 47743.105141367996,
+  "longest_print_duration": 40682.149898923,
+  "longest_print_date": 1746390099,
+  "files_uploaded": 6,
+  "files_deleted": 0,
+  "plugins_installed": 0,
+  "plugins_uninstalled": 0,
+  "most_plugins": 24,
+  "achievements": 4
+}

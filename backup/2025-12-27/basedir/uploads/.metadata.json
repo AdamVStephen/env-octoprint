@@ -1,0 +1,356 @@
+{
+  "CE3E3V2_ParametricBedLevel.gcode": {
+    "hash": "4519571ed780eb6d85a76737b5c18bb890c140a9",
+    "analysis": {
+      "printingArea": {
+        "maxX": 203.498,
+        "maxY": 203.498,
+        "maxZ": 0.4,
+        "minX": 0.1,
+        "minY": 20.0,
+        "minZ": 0.0
+      },
+      "dimensions": {
+        "depth": 183.498,
+        "height": 0.4,
+        "width": 203.398
+      },
+      "travelArea": {
+        "maxX": 203.498,
+        "maxY": 235.0,
+        "maxZ": 10.6,
+        "minX": 0.0,
+        "minY": 0.0,
+        "minZ": 0.0
+      },
+      "travelDimensions": {
+        "depth": 235.0,
+        "height": 10.6,
+        "width": 203.498
+      },
+      "estimatedPrintTime": 953.7162212024585,
+      "filament": {
+        "tool0": {
+          "length": 653.1167199999992,
+          "volume": 0.0
+        }
+      }
+    },
+    "history": [
+      {
+        "timestamp": 1745149680.5117588,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1745150141.2877958,
+        "success": false,
+        "printerProfile": "_default"
+      }
+    ],
+    "statistics": {
+      "averagePrintTime": {},
+      "lastPrintTime": {}
+    }
+  },
+  "CE3E3V2_ParametricBedLevel-V2.gcode": {
+    "hash": "62e4b349230ff85b1aecce966b9d5c57b1211c1c",
+    "analysis": {
+      "printingArea": {
+        "maxX": 203.498,
+        "maxY": 203.498,
+        "maxZ": 0.4,
+        "minX": 0.1,
+        "minY": 20.0,
+        "minZ": 0.0
+      },
+      "dimensions": {
+        "depth": 183.498,
+        "height": 0.4,
+        "width": 203.398
+      },
+      "travelArea": {
+        "maxX": 203.498,
+        "maxY": 235.0,
+        "maxZ": 10.6,
+        "minX": 0.0,
+        "minY": 0.0,
+        "minZ": 0.0
+      },
+      "travelDimensions": {
+        "depth": 235.0,
+        "height": 10.6,
+        "width": 203.498
+      },
+      "estimatedPrintTime": 953.7174205354512,
+      "filament": {
+        "tool0": {
+          "length": 653.1176199999994,
+          "volume": 0.0
+        }
+      }
+    }
+  },
+  "CE3E3V2_ParametricBedLevel-Default.gcode": {
+    "hash": "3dd2edb3cecdf6d42f2073ad45bcaa1bd404fe58",
+    "analysis": {
+      "printingArea": {
+        "maxX": 176.727,
+        "maxY": 200.0,
+        "maxZ": 0.3,
+        "minX": 0.1,
+        "minY": 20.0,
+        "minZ": 0.0
+      },
+      "dimensions": {
+        "depth": 180.0,
+        "height": 0.3,
+        "width": 176.627
+      },
+      "travelArea": {
+        "maxX": 176.727,
+        "maxY": 235.0,
+        "maxZ": 10.4,
+        "minX": 0.0,
+        "minY": 0.0,
+        "minZ": 0.0
+      },
+      "travelDimensions": {
+        "depth": 235.0,
+        "height": 10.4,
+        "width": 176.727
+      },
+      "estimatedPrintTime": 253.46056079484563,
+      "filament": {
+        "tool0": {
+          "length": 174.19664000000014,
+          "volume": 0.0
+        }
+      }
+    },
+    "history": [
+      {
+        "timestamp": 1745248690.7586675,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1745250673.4395695,
+        "printTime": 408.84646359399994,
+        "success": true,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1745252822.610793,
+        "printTime": 476.76948360999995,
+        "success": true,
+        "printerProfile": "_default"
+      }
+    ],
+    "statistics": {
+      "averagePrintTime": {
+        "_default": 442.80797360199995
+      },
+      "lastPrintTime": {
+        "_default": 476.76948360999995
+      }
+    }
+  },
+  "CE3E3V2_plekcard_AS.gcode": {
+    "hash": "34cd00c27f080e99c8246574e40c6b9da3e28573",
+    "analysis": {
+      "printingArea": {
+        "maxX": 171.5,
+        "maxY": 200.0,
+        "maxZ": 1.4,
+        "minX": 0.1,
+        "minY": 20.0,
+        "minZ": 0.0
+      },
+      "dimensions": {
+        "depth": 180.0,
+        "height": 1.4,
+        "width": 171.4
+      },
+      "travelArea": {
+        "maxX": 171.5,
+        "maxY": 235.0,
+        "maxZ": 11.6,
+        "minX": 0.0,
+        "minY": 0.0,
+        "minZ": 0.0
+      },
+      "travelDimensions": {
+        "depth": 235.0,
+        "height": 11.6,
+        "width": 171.5
+      },
+      "estimatedPrintTime": 2677.0327174048634,
+      "filament": {
+        "tool0": {
+          "length": 2005.6883900000005,
+          "volume": 0.0
+        }
+      }
+    },
+    "history": [
+      {
+        "timestamp": 1745254692.720279,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1745254773.4880698,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1745257718.7385154,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1745260777.2845092,
+        "printTime": 3011.23998638,
+        "success": true,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1746271117.8590612,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1746273128.579631,
+        "success": false,
+        "printerProfile": "_default"
+      }
+    ],
+    "statistics": {
+      "averagePrintTime": {
+        "_default": 3011.23998638
+      },
+      "lastPrintTime": {
+        "_default": 3011.23998638
+      }
+    }
+  },
+  "CE3E3V2_plekcard_ASLowQ_40mmps_Brim_25pcfill.gcode": {
+    "hash": "d06917f8a654e4e22cb8c7a3dd8e05732fbb88ca",
+    "analysis": {
+      "printingArea": {
+        "maxX": 168.3,
+        "maxY": 200.0,
+        "maxZ": 1.68,
+        "minX": 0.1,
+        "minY": 20.0,
+        "minZ": 0.0
+      },
+      "dimensions": {
+        "depth": 180.0,
+        "height": 1.68,
+        "width": 168.20000000000002
+      },
+      "travelArea": {
+        "maxX": 168.3,
+        "maxY": 235.0,
+        "maxZ": 11.879999999999999,
+        "minX": 0.0,
+        "minY": 0.0,
+        "minZ": 0.0
+      },
+      "travelDimensions": {
+        "depth": 235.0,
+        "height": 11.879999999999999,
+        "width": 168.3
+      },
+      "estimatedPrintTime": 2733.609045856,
+      "filament": {
+        "tool0": {
+          "length": 2464.7142899999994,
+          "volume": 0.0
+        }
+      }
+    },
+    "history": [
+      {
+        "timestamp": 1746274460.846755,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1746279987.650225,
+        "success": false,
+        "printerProfile": "_default"
+      },
+      {
+        "timestamp": 1746286178.9183714,
+        "printTime": 3164.0993088609976,
+        "success": true,
+        "printerProfile": "_default"
+      }
+    ],
+    "statistics": {
+      "averagePrintTime": {
+        "_default": 3164.0993088609976
+      },
+      "lastPrintTime": {
+        "_default": 3164.0993088609976
+      }
+    }
+  },
+  "CE3E3V2_LaptopStand_Brim_NoSupport_Std_215_70_11h52m.gcode": {
+    "hash": "9b04702cea7726f8b4bedb03ba06f5d84429f0f0",
+    "history": [
+      {
+        "timestamp": 1746390099.4780428,
+        "printTime": 40682.149898923,
+        "success": true,
+        "printerProfile": "_default"
+      }
+    ],
+    "statistics": {
+      "averagePrintTime": {
+        "_default": 40682.149898923
+      },
+      "lastPrintTime": {
+        "_default": 40682.149898923
+      }
+    },
+    "analysis": {
+      "printingArea": {
+        "maxX": 195.492,
+        "maxY": 212.896,
+        "maxZ": 80.0,
+        "minX": 0.1,
+        "minY": 20.0,
+        "minZ": 0.0
+      },
+      "dimensions": {
+        "depth": 192.896,
+        "height": 80.0,
+        "width": 195.392
+      },
+      "travelArea": {
+        "maxX": 195.492,
+        "maxY": 235.0,
+        "maxZ": 90.2,
+        "minX": 0.0,
+        "minY": 0.0,
+        "minZ": 0.0
+      },
+      "travelDimensions": {
+        "depth": 235.0,
+        "height": 90.2,
+        "width": 195.492
+      },
+      "estimatedPrintTime": 31796.462514496186,
+      "filament": {
+        "tool0": {
+          "length": 32973.46016999947,
+          "volume": 0.0
+        }
+      }
+    }
+  }
+}
